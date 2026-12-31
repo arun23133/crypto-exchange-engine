@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crypto-exchange-engine"
+version = "1.0.0"
+description = "Dependency-free central limit order book matching engine with fees, holds, risk checks, persistence and a JSON API (educational)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+py-modules = ["exchange_engine", "persistence", "api_server", "cli"]
